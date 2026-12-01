@@ -181,7 +181,7 @@ GitHubリポジトリDL版（またはスマートインストール構成）で
 ```text
 ?test=<script>alert(1)</script>
 ```
-* **アクセス例**: `https://example.com<script>alert(1)</script>`
+* **アクセス例**: `https://example.com/?test=<script>alert(1)</script>`
 
 ### 2. 管理画面のフォーム入力で試す方法（POST送信）
 ブログ記事や固定ページの編集画面で試す場合は、エディタによって自動エスケープ変換される「本文欄」ではなく、プレーンテキストとして送信される **「タイトル欄」** に以下の文字列を入力して「保存」を押します。
